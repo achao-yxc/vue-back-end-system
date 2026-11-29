@@ -35,10 +35,9 @@ instance.interceptors.response.use(response => {
   // console.log(response);
   const { data: {code, msg} } = response
   switch (code) {
-  //   case 401:
-  //     Toast.fail(msg)
-  //     router.push({ name: 'RegisterIndex' })
-  //     break;
+    case 404:
+      ElMessage.error(msg)
+      break;
     case 500:
       ElMessage.error(msg)
       break;
