@@ -37,8 +37,6 @@
     await formRef.value.validate(async (valid) => {
       if (valid) {
         // form.password = encrypt(form.password)
-        // const result = encrypt(form.password)
-        // console.log(result)
         userStore.login({
           username: form.username,
           password: encrypt(form.password)
